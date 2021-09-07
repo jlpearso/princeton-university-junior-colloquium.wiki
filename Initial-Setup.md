@@ -3,12 +3,12 @@ Initial setup
 # Installing Global Protect VPN
 
 In order to access Adroit, you must first have a VPN application called Global Protect installed and your connection tested. 
-* Information about what Global Protect is can be found here. 
-* Installation instructions are found here.
-* If you have issues, please contact the OIT help desk by emailing helpdesk@princeton.edu  or by using the chat option available under the “information Technology” box on the OIT contact page.
-* Common trouble-shooting steps for connecting to Global Protect on a Mac
-> * If GlobalProtect does not connect soon after you install it, your computer may be blocking the Palo Alto app through its security preferences. To fix this, go to Apple Menu —> System Preferences —> Security & Privacy —> General. Click on the lock icon in the bottom left hand corner and enter your computer’s credentials when prompted. Click “Allow” next to the line about Palo Alto being blocked at the bottom of the tab.
-> * Re-start your computer and try lofting on the Global Protect again. If it still doesn’t work, you may need to force quit the app through the Apple Menu —> Force Quit. Select Global Protect and confirm. You can also do this by right (or Ctrl) clicking the app and selecting ‘Force Quit”.
+1. Information about what Global Protect is can be found here. 
+2. Installation instructions are found here.
+3. If you have issues, please contact the OIT help desk by emailing helpdesk@princeton.edu  or by using the chat option available under the “information Technology” box on the OIT contact page.
+4. Common trouble-shooting steps for connecting to Global Protect on a Mac
+  - If GlobalProtect does not connect soon after you install it, your computer may be blocking the Palo Alto app through its security preferences. To fix this, go to Apple Menu —> System Preferences —> Security & Privacy —> General. Click on the lock icon in the bottom left hand corner and enter your computer’s credentials when prompted. Click “Allow” next to the line about Palo Alto being blocked at the bottom of the tab.
+  - Re-start your computer and try lofting on the Global Protect again. If it still doesn’t work, you may need to force quit the app through the Apple Menu —> Force Quit. Select Global Protect and confirm. You can also do this by right (or Ctrl) clicking the app and selecting ‘Force Quit”.
 
 
 
