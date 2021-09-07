@@ -1,6 +1,4 @@
-Initial setup
-
-# Installing Global Protect VPN
+## Installing Global Protect VPN
 
 In order to access Adroit, you must first have a VPN application called Global Protect installed and your connection tested. 
 1. Information about what Global Protect is can be found [here](https://princeton.service-now.com/service?id=kb_article&sys_id=1eb71d161b678c50435885d56b4bcb91). 
@@ -12,18 +10,18 @@ In order to access Adroit, you must first have a VPN application called Global P
 
 
 
-# Requesting an Adroit Account
+## Requesting an Adroit Account
 
 In a browser go to https://forms.rc.princeton.edu/registration/?q=adroit and fill out the form:
 
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Request-Adroit-Account.gif)
 
 
-# Connecting to Adroit
+## Connecting to Adroit
 In a browser go to https://myadroit.princeton.edu and supply your princeton credentials:
 
 
-# Uploading Jupiter Notebooks and Files
+## Uploading Jupiter Notebooks and Files
 Create a folder titled ‘JC’ and upload a notebook and data.
 
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Upload-Notebook.gif)
