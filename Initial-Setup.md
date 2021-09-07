@@ -3,7 +3,7 @@ Initial setup
 # Installing Global Protect VPN
 
 In order to access Adroit, you must first have a VPN application called Global Protect installed and your connection tested. 
-1. Information about what Global Protect is can be found here. 
+1. Information about what Global Protect is can be found [here](https://princeton.service-now.com/service?id=kb_article&sys_id=1eb71d161b678c50435885d56b4bcb91). 
 2. Installation instructions are found here.
 3. If you have issues, please contact the OIT help desk by emailing helpdesk@princeton.edu  or by using the chat option available under the “information Technology” box on the OIT contact page.
 4. Common trouble-shooting steps for connecting to Global Protect on a Mac
