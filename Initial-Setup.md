@@ -26,3 +26,4 @@ In a browser go to https://myadroit.princeton.edu and supply your princeton cred
 # Uploading Jupiter Notebooks and Files
 Create a folder titled ‘JC’ and upload a notebook and data.
 
+![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Upload-Notebook.gif)
