@@ -3,8 +3,8 @@ Initial setup
 # Installing Global Protect VPN
 
 In order to access Adroit, you must first have a VPN application called Global Protect installed and your connection tested. 
-1. Information about what Global Protect is can be found [here](https://princeton.service-now.com/service?id=kb_article&sys_id=1eb71d161b678c50435885d56b4bcb91). 
-2. Installation instructions are found here.
+1. Information about what Global Protect is can be found at https://princeton.service-now.com/service?id=kb_article&sys_id=1eb71d161b678c50435885d56b4bcb91. 
+2. Installation instructions are found at https://princeton.service-now.com/service?id=kb_article&sys_id=125a7bb11b6b4850435885d56b4bcb05.
 3. If you have issues, please contact the OIT help desk by emailing helpdesk@princeton.edu  or by using the chat option available under the “information Technology” box on the OIT contact page.
 4. Common trouble-shooting steps for connecting to Global Protect on a Mac
     - If GlobalProtect does not connect soon after you install it, your computer may be blocking the Palo Alto app through its security preferences. To fix this, go to Apple Menu —> System Preferences —> Security & Privacy —> General. Click on the lock icon in the bottom left hand corner and enter your computer’s credentials when prompted. Click “Allow” next to the line about Palo Alto being blocked at the bottom of the tab.
