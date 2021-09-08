@@ -18,7 +18,7 @@ In a browser go to https://forms.rc.princeton.edu/registration/?q=adroit and fil
 
 
 ## Connecting to Adroit and Uploading Files
-In a browser go to https://myadroit.princeton.edu and supply your Princeton credentials. Then create directories and upload files.
+Make sure you are connected to the VPN. In a browser go to https://myadroit.princeton.edu and supply your Princeton credentials. Then create directories and upload files.
 
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Upload-Notebook.gif)
 
@@ -30,5 +30,5 @@ You must request a session before running a notebook. When your session is ready
 ## Running a Notebook
 Once you have requested a session, you can join it and launch 'test.ipynb'.
 
-![]()
+![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Run-Notebook.gif)
 
