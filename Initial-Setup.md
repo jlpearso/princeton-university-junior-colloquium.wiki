@@ -27,7 +27,12 @@ Create a folders and upload files.
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Upload-Notebook.gif)
 
 ## Requesting an Interactive Session
-You must request a session before running a notebook.
+You must request a session before running a notebook. When your session is ready, a blue 'Connect to Jupyter' button will appear.
 
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Request-Session.gif)
+
+## Running a Notebook
+Once you have requested a session, you can join it and launch 'test.ipynb'.
+
+![]()
 
