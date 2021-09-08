@@ -12,13 +12,14 @@ In order to access Adroit, you must first have a VPN application called Global P
 
 ## Requesting an Adroit Account
 
-In a browser go to https://forms.rc.princeton.edu/registration/?q=adroit and fill out the form:
+In a browser go to https://forms.rc.princeton.edu/registration/?q=adroit and fill out the form. Turn around times for creating these accounts is typically a day or two and you will receive an email when your account is created. If it is not created by Thursday, please inquire why at cses@princeton.edu and also let one of us know.
+
 
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Request-Adroit-Account.gif)
 
 
 ## Connecting to Adroit and Uploading Files
-Make sure you are connected to the VPN. In a browser go to https://myadroit.princeton.edu and supply your Princeton credentials. Then create directories and upload files.
+Make sure you are connected to the VPN. In a browser go to https://myadroit.princeton.edu and supply your Princeton credentials. Then create directories and upload files. For more information about Adroit, please visit [this page](https://researchcomputing.princeton.edu/systems-and-services/available-systems/adroit).  If you are having connection issues, please reach out to Computational Science and Engineering Support immediately with your issues at cses@princeton.edu.
 
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Upload-Notebook.gif)
 
