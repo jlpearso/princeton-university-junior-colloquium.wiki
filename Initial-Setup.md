@@ -17,12 +17,8 @@ In a browser go to https://forms.rc.princeton.edu/registration/?q=adroit and fil
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Request-Adroit-Account.gif)
 
 
-## Connecting to Adroit
-In a browser go to https://myadroit.princeton.edu and supply your princeton credentials:
-
-
-## Uploading Jupiter Notebooks and Files
-Create a folders and upload files.
+## Connecting to Adroit and Uploading Files
+In a browser go to https://myadroit.princeton.edu and supply your Princeton credentials. Then create directories and upload files.
 
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Upload-Notebook.gif)
 
