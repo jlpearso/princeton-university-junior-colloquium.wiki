@@ -32,3 +32,8 @@ Once you have requested a session, you can join it and launch 'test.ipynb'.
 
 ![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Run-Notebook.gif)
 
+## Closing Open Sessions
+When you are finished with your work, you should save your notebook, halt it, then close down your session to free up resources for others.
+
+![](https://github.com/jlpearso/princeton-university-junior-colloquium/blob/main/gifs/Close-Session.gif)
+
